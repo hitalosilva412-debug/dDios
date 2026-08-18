@@ -1,0 +1,22 @@
+﻿# Dependencias
+node_modules/
+
+# Variaveis de ambiente
+.env
+.env.*
+*.env
+
+# Cache de dados
+data_cache/
+
+# Progresso do usuario
+progresso/
+
+# Certificados emitidos
+docs/certificados-emitidos/
+
+# Arquivos temporarios
+*.tmp
+
+# Outros
+*.log
