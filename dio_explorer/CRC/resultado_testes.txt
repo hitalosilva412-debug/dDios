@@ -1,0 +1,37 @@
+test_campos_obrigatorios_presentes (__main__.TestCarregarTrilhas.test_campos_obrigatorios_presentes) ... ok
+test_json_carrega_com_sucesso (__main__.TestCarregarTrilhas.test_json_carrega_com_sucesso) ... ok
+test_json_tem_30_trilhas (__main__.TestCarregarTrilhas.test_json_tem_30_trilhas) ... ok
+test_busca_case_insensitive (__main__.TestCmdTrilha.test_busca_case_insensitive) ... ok
+test_plano_gerado_contem_lives (__main__.TestCmdTrilha.test_plano_gerado_contem_lives) ... ok
+test_plano_gerado_contem_nome_trilha (__main__.TestCmdTrilha.test_plano_gerado_contem_nome_trilha) ... ok
+test_trilha_inexistente_retorna_false (__main__.TestCmdTrilha.test_trilha_inexistente_retorna_false) ... ok
+test_trilha_inexistente_retorna_sugestoes (__main__.TestCmdTrilha.test_trilha_inexistente_retorna_sugestoes) ... ok
+test_trilha_java_encontrada (__main__.TestCmdTrilha.test_trilha_java_encontrada) ... ok
+test_trilha_python_encontrada (__main__.TestCmdTrilha.test_trilha_python_encontrada) ... ok
+test_desafio_java_intermediario (__main__.TestCmdDesafio.test_desafio_java_intermediario) ... ok
+test_desafio_nivel_invalido_ainda_retorna (__main__.TestCmdDesafio.test_desafio_nivel_invalido_ainda_retorna) ... ok
+test_desafio_sem_nivel_usa_intermediario (__main__.TestCmdDesafio.test_desafio_sem_nivel_usa_intermediario) ... ok
+test_desafio_tem_enunciado (__main__.TestCmdDesafio.test_desafio_tem_enunciado) ... ok
+test_desafio_tem_xp (__main__.TestCmdDesafio.test_desafio_tem_xp) ... ok
+test_certificado_arquivo_criado (__main__.TestCmdCertificado.test_certificado_arquivo_criado) ... ok
+test_certificado_contem_nome_trilha (__main__.TestCmdCertificado.test_certificado_contem_nome_trilha) ... ok
+test_certificado_contem_nome_usuario (__main__.TestCmdCertificado.test_certificado_contem_nome_usuario) ... ok
+test_certificado_emitido_com_sucesso (__main__.TestCmdCertificado.test_certificado_emitido_com_sucesso) ... ok
+test_certificado_tem_id (__main__.TestCmdCertificado.test_certificado_tem_id) ... ok
+test_certificado_trilha_inexistente (__main__.TestCmdCertificado.test_certificado_trilha_inexistente) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.022s
+
+OK
+
+============================================================
+  RESUMO DOS TESTES — DIO Explorer
+============================================================
+  Total de testes : 21
+  ✅ Passou        : 21
+  ❌ Falhou        : 0
+  📊 Cobertura     : 100.0%
+  🎯 Meta          : 70%
+  ✅ META ATINGIDA!
+============================================================
